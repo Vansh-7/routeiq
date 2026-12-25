@@ -1,0 +1,14 @@
+{
+  "PTA": {
+    "code": "PTA",
+    "name": "Patiala"
+  },
+  "NDLS": {
+    "code": "NDLS",
+    "name": "New Delhi"
+  },
+  "UMB": {
+    "code": "UMB",
+    "name": "Ambala Cantt"
+  }
+}
